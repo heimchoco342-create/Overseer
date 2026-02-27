@@ -1,0 +1,15 @@
+{
+  "name": "overseer-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @overseer/desktop dev",
+    "build": "pnpm -r build"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
